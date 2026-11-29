@@ -1,17 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-25T01:57:05.653Z",
+  "updatedAt": "2026-11-29T23:44:34.556Z",
   "source": "espn",
   "arsenal": [
-    {
-      "date": "2026-11-29T16:30Z",
-      "comp": "Premier League",
-      "opp": "Manchester City",
-      "venue": "Emirates Stadium",
-      "status": null,
-      "isHome": true,
-      "opponentId": 382
-    },
     {
       "date": "2026-12-02T20:15Z",
       "comp": "Premier League",
@@ -47,6 +38,15 @@
       "status": null,
       "isHome": true,
       "opponentId": 349
+    },
+    {
+      "date": "2026-12-20T16:30Z",
+      "comp": "Premier League",
+      "opp": "Manchester United",
+      "venue": "Emirates Stadium",
+      "status": null,
+      "isHome": true,
+      "opponentId": 360
     }
   ],
   "italy": []
