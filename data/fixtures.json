@@ -1,17 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T06:22:48.751Z",
+  "updatedAt": "2026-12-06T19:55:57.120Z",
   "source": "espn",
   "arsenal": [
-    {
-      "date": "2026-12-06T16:30Z",
-      "comp": "Premier League",
-      "opp": "Tottenham Hotspur",
-      "venue": "Tottenham Hotspur Stadium",
-      "status": null,
-      "isHome": false,
-      "opponentId": 367
-    },
     {
       "date": "2026-12-09T20:00Z",
       "comp": "Champions League",
@@ -47,6 +38,15 @@
       "status": null,
       "isHome": false,
       "opponentId": 384
+    },
+    {
+      "date": "2026-12-30T19:30Z",
+      "comp": "Premier League",
+      "opp": "Fulham",
+      "venue": "Craven Cottage",
+      "status": null,
+      "isHome": false,
+      "opponentId": 370
     }
   ],
   "italy": []
