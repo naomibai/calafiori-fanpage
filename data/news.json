@@ -1,7 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T01:23:32.709Z",
+  "updatedAt": "2026-12-08T17:45:05.837Z",
   "items": [
+    {
+      "id": "a021ee252dfa4bee",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1qMUJDWGlGbjhYR21QVEw4MkRsQVgtN280ZGFYblIyeFE4ZkNDUDFDdGVuektlSVJjTmRsTlloTWlaUlZpbDNMZl9CLWlhUEE?oc=5",
+      "title": "FPL GW15 sell list: João Pedro a must-sell at 0% to play, Cherki and Calafiori also flagged",
+      "titleZh": null,
+      "source": "懂球帝",
+      "sourceType": "media",
+      "description": "FPL GW15 sell list: João Pedro a must-sell at 0% to play, Cherki and Calafiori also flagged&nbsp;&nbsp;懂球帝",
+      "publishedAt": "2026-12-08T03:18:00.000Z",
+      "imageUrl": null
+    },
     {
       "id": "8badff384dc7d60d",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMi1CZG1JZlR0dklsbXROMXZ0ZzNHRTMwNFdCTTZTWlV4clhPRkVOd0pFNFhJQ2ZYNlpOa0xWQWhZWTRlcm1RWUcwWDZ0VHBwUDVXQVhGUHMzdm4zUmh5WW9kVG5jZkdyTlV5TUFHRk1QMW9XVm40SlhyVTF1aGtvV0pzNEFPR1FBRDAtWlRSTGtjZVFJRWEwdmlOeUlvaXhQNTdNSUxocURSbU9FSFY2bw?oc=5",
@@ -264,17 +275,6 @@
       "sourceType": "media",
       "description": "Weds team news: Isak + Vuskovic start, Konsa, Calafiori + Tavernier benched&nbsp;&nbsp;Fantasy Football Scout",
       "publishedAt": "2026-12-02T19:43:43.000Z",
-      "imageUrl": null
-    },
-    {
-      "id": "eb721147d6828447",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSnVMRll1R2FuUUNsWUlpN2hWQUQ4MGVPUFE4Wk9WR2ZWZkQ3a1V2WTVZY3RZVm9rUXNpLXRxdEdWV0tfTTZzTS1OV3MxMXRzMDFnUl9JdElmSWRZSW9aZXNRTl94QkZiTG9yWVlGMnRkZW1kbWNOQUlwT21SajJ1YS1ldE9sbGs5OEpuMmg1SQ?oc=5",
-      "title": "Riccardo Calafiori joins Arsenal's watch club with a banger of a Richard Mille",
-      "titleZh": null,
-      "source": "British GQ",
-      "sourceType": "media",
-      "description": "Riccardo Calafiori joins Arsenal's watch club with a banger of a Richard Mille&nbsp;&nbsp;British GQ",
-      "publishedAt": "2026-12-01T10:25:27.000Z",
       "imageUrl": null
     }
   ]
