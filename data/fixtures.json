@@ -1,17 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T19:55:57.120Z",
+  "updatedAt": "2026-12-09T20:02:21.038Z",
   "source": "espn",
   "arsenal": [
-    {
-      "date": "2026-12-09T20:00Z",
-      "comp": "Champions League",
-      "opp": "Real Madrid",
-      "venue": "Emirates Stadium",
-      "status": null,
-      "isHome": true,
-      "opponentId": 86
-    },
     {
       "date": "2026-12-13T14:00Z",
       "comp": "Premier League",
@@ -47,6 +38,15 @@
       "status": null,
       "isHome": false,
       "opponentId": 370
+    },
+    {
+      "date": "2027-01-02T15:00Z",
+      "comp": "Premier League",
+      "opp": "Ipswich Town",
+      "venue": "Emirates Stadium",
+      "status": null,
+      "isHome": true,
+      "opponentId": 373
     }
   ],
   "italy": []
