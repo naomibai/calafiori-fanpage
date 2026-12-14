@@ -1,17 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T20:02:21.038Z",
+  "updatedAt": "2026-12-14T03:22:58.464Z",
   "source": "espn",
   "arsenal": [
-    {
-      "date": "2026-12-13T14:00Z",
-      "comp": "Premier League",
-      "opp": "AFC Bournemouth",
-      "venue": "Emirates Stadium",
-      "status": null,
-      "isHome": true,
-      "opponentId": 349
-    },
     {
       "date": "2026-12-20T16:30Z",
       "comp": "Premier League",
@@ -47,6 +38,15 @@
       "status": null,
       "isHome": true,
       "opponentId": 373
+    },
+    {
+      "date": "2027-01-05T19:30Z",
+      "comp": "Premier League",
+      "opp": "Brentford",
+      "venue": "Emirates Stadium",
+      "status": null,
+      "isHome": true,
+      "opponentId": 337
     }
   ],
   "italy": []
