@@ -1,17 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T03:22:58.464Z",
+  "updatedAt": "2026-12-20T16:54:35.644Z",
   "source": "espn",
   "arsenal": [
-    {
-      "date": "2026-12-20T16:30Z",
-      "comp": "Premier League",
-      "opp": "Manchester United",
-      "venue": "Emirates Stadium",
-      "status": null,
-      "isHome": true,
-      "opponentId": 360
-    },
     {
       "date": "2026-12-27T19:00Z",
       "comp": "Premier League",
@@ -47,6 +38,15 @@
       "status": null,
       "isHome": true,
       "opponentId": 337
+    },
+    {
+      "date": "2027-01-08T19:45Z",
+      "comp": "FA Cup",
+      "opp": "Bradford City",
+      "venue": "Valley Parade",
+      "status": null,
+      "isHome": false,
+      "opponentId": 387
     }
   ],
   "italy": []
