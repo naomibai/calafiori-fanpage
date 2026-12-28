@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T21:55:03.007Z",
+  "updatedAt": "2026-12-28T04:58:49.783Z",
   "items": [
     {
       "id": "2dc7c331d42702a4",
@@ -11,6 +11,17 @@
       "sourceType": "media",
       "description": "Arsenal ratings: Saliba a rock at the back but Calafiori hooked early and mixed bag Max Dowman gets booked for diving&nbsp;&nbsp;The Sun",
       "publishedAt": "2026-12-27T21:13:00.000Z",
+      "imageUrl": null
+    },
+    {
+      "id": "dc3bb081b9676aa3",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR1hoeHdyU2VhSHNxNHFLVWhMSVdPdzhLYzc0dVJDX2I3S0dycTY0amRwVENmbFNhVEdmdnFiMjREREZDVGw4ODV1Y0FWUmhkUGtlNl9tTXhidUR6cGYtUXRXMm1MZFVDbVNyNkxZOG53RkNnNDJLb1FUU1F6NVBpWnJRdE9ZdjRqcFF3Zmh2T3FTVmt2MkRONXNGUjVVUGpxQW1hQVhScS1FeTA?oc=5",
+      "title": "Arteta's update on Rice, Calafiori and Mosquera ahead of Bournemouth trip",
+      "titleZh": null,
+      "source": "Premier League",
+      "sourceType": "media",
+      "description": "Arteta's update on Rice, Calafiori and Mosquera ahead of Bournemouth trip&nbsp;&nbsp;Premier League",
+      "publishedAt": "2026-12-27T20:29:59.000Z",
       "imageUrl": null
     },
     {
@@ -110,17 +121,6 @@
       "sourceType": "media",
       "description": "Riccardo Calafiori reacts to Christos Tzolis’ maiden Arsenal goal vs Man Utd&nbsp;&nbsp;ArsenalNews.co.uk",
       "publishedAt": "2026-12-21T06:46:01.000Z",
-      "imageUrl": null
-    },
-    {
-      "id": "02d67db8140e4e24",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZjFkRm5hTTlIdkJWSTZ6N0N1UHFWOE4zMF9sVDRNV1pteEZpS05OZHFoQ1JHU3ZoV2d0M0ZnTXBEamxPZEJDVFUtbjhTQ0Eya0c0YTlwQ0ZMSnJ3S3AybTlaTFowOExVcXlhNDUtNjhlMG5OSFZrVmlyaGNJRVVDdUxZVzFmN0o5bW1GcG1UVFBPVzQ5MGRyODE4UEZxd1pyLUxmdXE3Q3NmcENOOGJuUHlLWQ?oc=5",
-      "title": "Arsenal star Riccardo Calafiori scores off the pitch too!",
-      "titleZh": null,
-      "source": "Mid-Day",
-      "sourceType": "media",
-      "description": "Arsenal star Riccardo Calafiori scores off the pitch too!&nbsp;&nbsp;Mid-Day",
-      "publishedAt": "2026-12-21T03:46:00.000Z",
       "imageUrl": null
     }
   ]
