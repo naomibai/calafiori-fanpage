@@ -1,7 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T14:38:03.313Z",
+  "updatedAt": "2026-12-29T23:10:03.933Z",
   "items": [
+    {
+      "id": "a9f53987b25b2386",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZGRFVXU4RGZmREhFUjdROTlBOE53SlVfUERYTnlidkVaVWVlVkFpeGpRX25lbHFncDlNbTJLMnZOQkxnNkxrZFdNTDVpSlU0aFJDZlVjN1U1d3dxdllIWk1kcFVCaFhLel80bGctUEV3YTVqTHZDcFhPa0NrR1B3dUVnTkI4ZC1m?oc=5",
+      "title": "Watch: Arteta's injury update on Calafiori and Timber",
+      "titleZh": null,
+      "source": "Premier League",
+      "sourceType": "media",
+      "description": "Watch: Arteta's injury update on Calafiori and Timber&nbsp;&nbsp;Premier League",
+      "publishedAt": "2026-12-29T08:13:50.000Z",
+      "imageUrl": null
+    },
     {
       "id": "343887e97790accb",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE40X1hMcUlkc0hMem9rVTRWRnJQVl9NVUYwY085M0tjaVVzREloWm9EclNSTHRjSWZaMllYd3NQUU9tM01JTDV0UlpSRk1jUDhnQUtZdVZWVVprWVU0akV3X05mSENRS09jYTE5VmF2TkhzYkVpNVFJ?oc=5",
@@ -110,17 +121,6 @@
       "sourceType": "media",
       "description": "Hincapie signs new Arsenal contract, so what now for Calafiori?&nbsp;&nbsp;Arsenal Insider",
       "publishedAt": "2026-12-23T14:00:00.000Z",
-      "imageUrl": null
-    },
-    {
-      "id": "8713d7eed7a13d78",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObGYwZU1OTW1fTVFDU2t6Z09HZjZzRkpXV2IxQWk3M21SRzBZY1VIWE5ZMUdEOFlBbGhqN21iVWwxMEE0WGVBSHd6d1lVOC1MUVA2b0ZoZWNLOUc5czVIaTQwMldYaVgwUHVTUDh3eFRjSV9NcTRTaEp2NHdVZU1jOHBVOU1aSk45dDZWRjJyMlVremN6MXE0N1BmUjJ5TWJmYkMwT3NDVFVTQ3ZoMkVHYWYzZERoaE4zTmtVY1NOZXE3VTA?oc=5",
-      "title": "Pedro, Alysson, Evanilson, Calafiori: Buy, keep or sell in Gameweek 17?",
-      "titleZh": null,
-      "source": "Fantasy Football Scout",
-      "sourceType": "media",
-      "description": "Pedro, Alysson, Evanilson, Calafiori: Buy, keep or sell in Gameweek 17?&nbsp;&nbsp;Fantasy Football Scout",
-      "publishedAt": "2026-12-22T18:55:16.000Z",
       "imageUrl": null
     }
   ]
