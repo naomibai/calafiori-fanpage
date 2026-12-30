@@ -1,17 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T21:55:01.666Z",
+  "updatedAt": "2026-12-30T23:26:30.824Z",
   "source": "espn",
   "arsenal": [
-    {
-      "date": "2026-12-30T19:30Z",
-      "comp": "Premier League",
-      "opp": "Fulham",
-      "venue": "Craven Cottage",
-      "status": null,
-      "isHome": false,
-      "opponentId": 370
-    },
     {
       "date": "2027-01-02T15:00Z",
       "comp": "Premier League",
@@ -47,6 +38,15 @@
       "status": null,
       "isHome": false,
       "opponentId": 306
+    },
+    {
+      "date": "2027-01-20T20:00Z",
+      "comp": "Champions League",
+      "opp": "Real Betis",
+      "venue": "Estadio La Cartuja",
+      "status": null,
+      "isHome": false,
+      "opponentId": 244
     }
   ],
   "italy": []
